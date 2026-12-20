@@ -1,0 +1,7 @@
+text = input("Текст: ")
+words = text.split()
+normalized = " ".join(words)
+print("Исходная длина:", len(text))
+print("Новая длина:", len(normalized))
+print("Текст:", normalized)
+print("Слов:", len(words))
