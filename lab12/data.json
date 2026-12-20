@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Книжная встреча", "category": "культура", "amount": 12, "completed": false},
+  {"id": 2, "title": "Турнир", "category": "спорт", "amount": 20, "completed": true},
+  {"id": 3, "title": "Лекция", "category": "учёба", "amount": 15, "completed": false},
+  {"id": 4, "title": "Концерт", "category": "культура", "amount": 30, "completed": true}
+]
