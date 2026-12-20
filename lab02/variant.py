@@ -1,0 +1,5 @@
+total = int(input("Количество плиток: "))
+capacity = int(input("Плиток в упаковке: "))
+print("Полных:", total // capacity)
+print("Остаток:", total % capacity)
+print("Всего:", (total + capacity - 1) // capacity)
